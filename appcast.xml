@@ -3,6 +3,27 @@
     <channel>
         <title>MacControl</title>
         <item>
+            <title>0.6.1</title>
+            <pubDate>Sun, 29 Nov 2026 15:04:27 -0700</pubDate>
+            <link>https://4realia.github.io/MacControl-releases/</link>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
+<ul>
+<li><strong>Settings… link</strong> at the bottom of the sidebar (same window as MacControl menu → Settings…, ⌘,).</li>
+<li><strong>Settings → About:</strong> links to the terms of use and the privacy page, and the full license text for Sparkle (MIT), which handles updates.</li>
+<li>Release script: checks that the Sparkle license is in the built app, and updates the local releases repo clone before publishing.</li>
+<li>Also the first release delivered by auto-update, to test it end to end.</li>
+</ul>
+</body>
+]]></description>
+            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.6.1.dmg" length="2591866" type="application/octet-stream" sparkle:edSignature="/T7zlJ50iYbHpJMDBmjFjuJ377SN0yxd9nYPyZm/RkJm0M0oKzm8x60CddZvCTPiSMzU+LjaTXNkNx9c0QQ6Dg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl12-11.delta" sparkle:deltaFrom="11" length="185246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ns8vPIiVsz7l4RoohozFOwwplLK2XrLVWKQ9+WahuwdqBn37R6xm0w8hDW6oLSlKK6XBRpJBwshjWjgeGSZPDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Sun, 29 Nov 2026 11:20:17 -0700</pubDate>
             <link>https://4realia.github.io/MacControl-releases/</link>
