@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
+<ul>
+<li><strong>Automatic updates.</strong> MacControl checks for updates daily and asks before installing, with release notes.</li>
+<ul>
+<li><strong>Check for Updates Now</strong> in the MacControl menu, in Settings (⌘,) → Updates, and at the bottom of the sidebar.</li>
+<li>Settings → Updates: turn automatic checks on/off, daily or weekly, optional install-without-asking, installed version, last check time.</li>
+<li>Updates are verified with an EdDSA signature and your Developer ID signature before installing. Updates are turned off in development builds.</li>
+</ul>
+<li>First signed, notarized build, distributed as a DMG.</li>
+<li><strong>Startup Items: see through launchers.</strong> Items that run <code>/usr/bin/open</code>, a shell (<code>sh</code>/<code>bash</code>/<code>zsh -c</code>), <code>env</code>, or a script interpreter (<code>python3</code>, <code>osascript</code>, …) now show the <strong>target's</strong> signature as "via open → Vendor (TEAMID)", not Apple's signature on the launcher. ⚠️ marks targets that are missing, unknown, unsigned, or invalid. The Program column shows the target "(via open)". Missing targets count as <strong>Missing program</strong>.</li>
+<li><strong>Cleanup:</strong> startup items whose launcher target no longer exists (e.g. an <code>open</code> agent for a deleted app) are flagged as high-confidence orphans.</li>
+</ul>
+</body>

@@ -1,0 +1,29 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MacControl</title>
+        <item>
+            <title>0.6.0</title>
+            <pubDate>Sun, 29 Nov 2026 11:20:17 -0700</pubDate>
+            <link>https://4realia.github.io/MacControl-releases/</link>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
+<ul>
+<li><strong>Automatic updates.</strong> MacControl checks for updates daily and asks before installing, with release notes.</li>
+<ul>
+<li><strong>Check for Updates Now</strong> in the MacControl menu, in Settings (⌘,) → Updates, and at the bottom of the sidebar.</li>
+<li>Settings → Updates: turn automatic checks on/off, daily or weekly, optional install-without-asking, installed version, last check time.</li>
+<li>Updates are verified with an EdDSA signature and your Developer ID signature before installing. Updates are turned off in development builds.</li>
+</ul>
+<li>First signed, notarized build, distributed as a DMG.</li>
+<li><strong>Startup Items: see through launchers.</strong> Items that run <code>/usr/bin/open</code>, a shell (<code>sh</code>/<code>bash</code>/<code>zsh -c</code>), <code>env</code>, or a script interpreter (<code>python3</code>, <code>osascript</code>, …) now show the <strong>target's</strong> signature as "via open → Vendor (TEAMID)", not Apple's signature on the launcher. ⚠️ marks targets that are missing, unknown, unsigned, or invalid. The Program column shows the target "(via open)". Missing targets count as <strong>Missing program</strong>.</li>
+<li><strong>Cleanup:</strong> startup items whose launcher target no longer exists (e.g. an <code>open</code> agent for a deleted app) are flagged as high-confidence orphans.</li>
+</ul>
+</body>
+]]></description>
+            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.6.0.dmg" length="2569827" type="application/octet-stream" sparkle:edSignature="kufdJZm/4TN1CD6f5F0ruQRakzTmt4rAW+6cLZC+Alja/GQHktg7qnML0Pov+JoLAIqbyclsAbpjH8gmFTlUDw=="/>
+        </item>
+    </channel>
+</rss>
