@@ -3,6 +3,32 @@
     <channel>
         <title>MacControl</title>
         <item>
+            <title>0.7.0</title>
+            <pubDate>Mon, 30 Nov 2026 07:13:19 -0700</pubDate>
+            <link>https://4realia.github.io/MacControl-releases/</link>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
+<ul>
+<li><strong>Admin helper.</strong> MacControl can install a small helper (Settings → Helper) that makes system changes for it. With the helper, you approve system changes with Touch ID or your password at most once every 5 minutes instead of typing your password for each one.</li>
+<ul>
+<li>Offered once on first launch; you can install or remove it any time in Settings → Helper.</li>
+<li>It only accepts requests from MacControl signed by the same developer, and only the same changes MacControl already makes, each checked again before it runs.</li>
+<li>File moves can't be redirected by links swapped in at the last moment, and never replace or land inside something already there.</li>
+<li>Without the helper, MacControl asks for your password for each change, as before.</li>
+</ul>
+</ul>
+</body>
+]]></description>
+            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.7.0.dmg" length="2896155" type="application/octet-stream" sparkle:edSignature="9bWKNXmg+KkNoANMzgL9iZzxp7YafggyoPQxEQtdzmqPYA1fmsTfRzquKrOVAWIlfvwSSF++V7IJ1dmkYOMPCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl15-13.delta" sparkle:deltaFrom="13" length="410802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZL23VRHuT47LicNaJxnI20oUupyXdPPU8b9JamU8oD6/N3NdcHm9arXqPat5wwH4bCSE4a/iecPCVfi8TuEbCg=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl15-12.delta" sparkle:deltaFrom="12" length="486490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PKZDrt1WKA+1kVJSBOpkTZlsFG6hISpCk+Ebgc8dDKr3mcyi5pJSr1+FocAM9YjRxTgX+xJnn9WKcdcR/9mWDA=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl15-11.delta" sparkle:deltaFrom="11" length="512438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OuZfppcaVcKo4bojxaPwkNKqjkn+Ztwv6SyzySG20wgcVMJ6Z9faipAzjbDvBppePcW5I0BKB3CA6ntO/VOLCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.6.2</title>
             <pubDate>Sun, 29 Nov 2026 19:03:57 -0700</pubDate>
             <link>https://4realia.github.io/MacControl-releases/</link>
@@ -48,29 +74,6 @@
             <sparkle:deltas>
                 <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl12-11.delta" sparkle:deltaFrom="11" length="185246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ns8vPIiVsz7l4RoohozFOwwplLK2XrLVWKQ9+WahuwdqBn37R6xm0w8hDW6oLSlKK6XBRpJBwshjWjgeGSZPDg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.6.0</title>
-            <pubDate>Sun, 29 Nov 2026 11:20:17 -0700</pubDate>
-            <link>https://4realia.github.io/MacControl-releases/</link>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
-<ul>
-<li><strong>Automatic updates.</strong> MacControl checks for updates daily and asks before installing, with release notes.</li>
-<ul>
-<li><strong>Check for Updates Now</strong> in the MacControl menu, in Settings (⌘,) → Updates, and at the bottom of the sidebar.</li>
-<li>Settings → Updates: turn automatic checks on/off, daily or weekly, optional install-without-asking, installed version, last check time.</li>
-<li>Updates are verified with an EdDSA signature and your Developer ID signature before installing. Updates are turned off in development builds.</li>
-</ul>
-<li>First signed, notarized build, distributed as a DMG.</li>
-<li><strong>Startup Items: see through launchers.</strong> Items that run <code>/usr/bin/open</code>, a shell (<code>sh</code>/<code>bash</code>/<code>zsh -c</code>), <code>env</code>, or a script interpreter (<code>python3</code>, <code>osascript</code>, …) now show the <strong>target's</strong> signature as "via open → Vendor (TEAMID)", not Apple's signature on the launcher. ⚠️ marks targets that are missing, unknown, unsigned, or invalid. The Program column shows the target "(via open)". Missing targets count as <strong>Missing program</strong>.</li>
-<li><strong>Cleanup:</strong> startup items whose launcher target no longer exists (e.g. an <code>open</code> agent for a deleted app) are flagged as high-confidence orphans.</li>
-</ul>
-</body>
-]]></description>
-            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.6.0.dmg" length="2569827" type="application/octet-stream" sparkle:edSignature="kufdJZm/4TN1CD6f5F0ruQRakzTmt4rAW+6cLZC+Alja/GQHktg7qnML0Pov+JoLAIqbyclsAbpjH8gmFTlUDw=="/>
         </item>
     </channel>
 </rss>
