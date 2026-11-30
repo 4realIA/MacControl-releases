@@ -3,6 +3,32 @@
     <channel>
         <title>MacControl</title>
         <item>
+            <title>0.6.2</title>
+            <pubDate>Sun, 29 Nov 2026 19:03:57 -0700</pubDate>
+            <link>https://4realia.github.io/MacControl-releases/</link>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
+<p>Safety fixes from an independent code review.</p>
+<ul>
+<li><strong>Uninstaller:</strong> if the admin step fails partway, the items that were already moved are now recorded in the Change Log, so they can be undone instead of being purged later. Items that are already gone are skipped. Items you own go to the Trash even in /Library, so the holding folder only holds system-owned items.</li>
+<li><strong>Uninstaller undo:</strong> only system-owned items that match their Change Log entry are moved back. Items that are missing, whose original spot is taken, or whose folder isn't a plain system folder are skipped and listed, not moved inside something else. MacControl checks what was actually restored; if anything wasn't, you can undo again to restore the rest.</li>
+<li><strong>Display Reset:</strong> the system display file is now backed up with admin rights into a folder only root can change, and restored only from there. Undo checks every backup exists before touching your current files. Full resets made by older versions can't restore the system file automatically; the Change Log says where its backup is.</li>
+<li><strong>Startup Items:</strong> undoing a change to a system service only acts on a job whose startup file is in /Library/LaunchDaemons with the same label. Admin commands for <code>launchctl</code> and <code>sfltool</code> are limited to their exact expected forms.</li>
+<li><strong>Uninstaller matching:</strong> apps with a too-general bundle ID (like <code>com</code>) match no files; files under Apple's <code>com.apple.*</code> names are never pre-ticked unless the app is verified as Apple's own (checked against Apple's root certificate, not the certificate name); files that also belong to another installed app are shown unticked.</li>
+<li><strong>Cleanup:</strong> "MacControl backups" no longer includes the Dock backups folder, which Dock undo needs.</li>
+<li>Release script: checks that the app's update key matches the signing key in your Keychain.</li>
+</ul>
+</body>
+]]></description>
+            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.6.2.dmg" length="2626935" type="application/octet-stream" sparkle:edSignature="5gm78uK/jks1x7r2bfNRh2vvwcL2AvRIN1xzb4E+ubrqnTAhk40CFAI17aE/xiCwhGy5uonhEq3Z1uqZezeBDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl13-12.delta" sparkle:deltaFrom="12" length="264042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xg0g3uLpzMi/KcdJQgeD9RXTuLcwMBt4yW/1d7flsFz2vE9coMRGGxaItfajXACSrVgpuKJHvsL2ozOd/x5RAg=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl13-11.delta" sparkle:deltaFrom="11" length="306346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="idDs32I1uTKRuegj9gMwqtpCvtlqfaUCzOG20SaT0Tyu3X1qA6Q4GGZ5fr8AOehZAMZpAXfCFM7fJw7wDN68BQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.6.1</title>
             <pubDate>Sun, 29 Nov 2026 15:04:27 -0700</pubDate>
             <link>https://4realia.github.io/MacControl-releases/</link>
