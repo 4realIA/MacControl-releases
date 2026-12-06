@@ -3,6 +3,35 @@
     <channel>
         <title>MacControl</title>
         <item>
+            <title>0.8.0</title>
+            <pubDate>Sun, 06 Dec 2026 16:32:23 -0600</pubDate>
+            <link>https://4realia.github.io/MacControl-releases/</link>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
+<ul>
+<li><strong>Battery</strong> (new section). See what's draining your battery right now:</li>
+<ul>
+<li><strong>Power use</strong>: how many watts the Mac is drawing, measured by the battery itself (including the display and graphics), and how long a full charge lasts at that rate.</li>
+<li><strong>Using the most CPU</strong>: apps ranked by CPU over 2 seconds, with helper processes counted toward their app. <strong>Quit</strong> an app (after you confirm), or jump to it in Startup Items or the Uninstaller.</li>
+<li><strong>Keeping your Mac awake</strong>: apps blocking sleep, who they're acting for, and for how long.</li>
+<li><strong>Battery health</strong>: condition, maximum capacity, capacity vs. design, charge cycles, and whether Low Power Mode is on for battery.</li>
+<li><strong>Tips</strong> based on what was measured, such as Low Power Mode, long-running sleep blockers, memory pressure, or one app using a lot of CPU.</li>
+<li>Refreshes every 15 seconds while open (can be turned off). No admin rights needed.</li>
+</ul>
+</ul>
+</body>
+]]></description>
+            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.8.0.dmg" length="3062596" type="application/octet-stream" sparkle:edSignature="DwRypR6xaQEgbbsOwliRLm1ZTLhVFlm+glKwuXzxfuhvOkeE9f2N1FcaEXkQH/cWhFqLAZv6ABFr5BfmbqxrCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl16-15.delta" sparkle:deltaFrom="15" length="389018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oY6UCd5MyQaGlTDyKfp/4mmeSbz5bohXdLswjcXX05pu/luFweboqvuckO5GoZmKBBOiZFdL2cwOr2cd2TvsAw=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl16-13.delta" sparkle:deltaFrom="13" length="581574" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kiYQJzw984l/jOHh8D38a0mcTGV+RHwV/GKiTh5TtQG5Fe7AQnxWGbON69FNaqSt6Tq9XSkq0wlj+bzvsW/+Dg=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl16-12.delta" sparkle:deltaFrom="12" length="657134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VHlok3E60DD5uJJzInXmXUC2MTdptdIok8icNG1bXWFG2Y/gV2MgsyqckIFnfjPZXI3QNnLYtKm1u7k7ccmiBA=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl16-11.delta" sparkle:deltaFrom="11" length="673650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="re0TaboMzs1oOpPrQvH440U3w/GowGZouexgCULO0zb47j+je4Ntj2V3MDfcBPNN66w9Kr1myejFiuyQVoHsAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Mon, 30 Nov 2026 07:13:19 -0700</pubDate>
             <link>https://4realia.github.io/MacControl-releases/</link>
@@ -52,27 +81,6 @@
             <sparkle:deltas>
                 <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl13-12.delta" sparkle:deltaFrom="12" length="264042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xg0g3uLpzMi/KcdJQgeD9RXTuLcwMBt4yW/1d7flsFz2vE9coMRGGxaItfajXACSrVgpuKJHvsL2ozOd/x5RAg=="/>
                 <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl13-11.delta" sparkle:deltaFrom="11" length="306346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="idDs32I1uTKRuegj9gMwqtpCvtlqfaUCzOG20SaT0Tyu3X1qA6Q4GGZ5fr8AOehZAMZpAXfCFM7fJw7wDN68BQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.6.1</title>
-            <pubDate>Sun, 29 Nov 2026 15:04:27 -0700</pubDate>
-            <link>https://4realia.github.io/MacControl-releases/</link>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
-<ul>
-<li><strong>Settings… link</strong> at the bottom of the sidebar (same window as MacControl menu → Settings…, ⌘,).</li>
-<li><strong>Settings → About:</strong> links to the terms of use and the privacy page, and the full license text for Sparkle (MIT), which handles updates.</li>
-<li>Release script: checks that the Sparkle license is in the built app, and updates the local releases repo clone before publishing.</li>
-<li>Also the first release delivered by auto-update, to test it end to end.</li>
-</ul>
-</body>
-]]></description>
-            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.6.1.dmg" length="2591866" type="application/octet-stream" sparkle:edSignature="/T7zlJ50iYbHpJMDBmjFjuJ377SN0yxd9nYPyZm/RkJm0M0oKzm8x60CddZvCTPiSMzU+LjaTXNkNx9c0QQ6Dg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl12-11.delta" sparkle:deltaFrom="11" length="185246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ns8vPIiVsz7l4RoohozFOwwplLK2XrLVWKQ9+WahuwdqBn37R6xm0w8hDW6oLSlKK6XBRpJBwshjWjgeGSZPDg=="/>
             </sparkle:deltas>
         </item>
     </channel>
