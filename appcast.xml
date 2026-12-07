@@ -3,6 +3,31 @@
     <channel>
         <title>MacControl</title>
         <item>
+            <title>0.8.1</title>
+            <pubDate>Sun, 06 Dec 2026 23:14:17 -0600</pubDate>
+            <link>https://4realia.github.io/MacControl-releases/</link>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
+<ul>
+<li><strong>Battery → Using the most memory</strong> (new): apps ranked by the memory they hold, with helper processes counted toward their app (all of Chrome's tabs count as Chrome). <strong>Quit</strong> works here too. Also shows macOS's own memory pressure level (as in Activity Monitor), how much is used and compressed, and whether the Mac is swapping.</li>
+<li>The memory tip now names the app holding the most memory.</li>
+<li><strong>Uninstaller:</strong> when macOS refuses to let MacControl move an item, the message now names the permission that's actually missing. Usually that's <strong>Full Disk Access</strong>, not App Management, which only covers apps themselves. If MacControl already has Full Disk Access, it says macOS protects that item.</li>
+<li><strong>Uninstaller and Cleanup</strong> now show a banner when Full Disk Access is off, and check again whenever you come back to MacControl (for example, after changing the setting).</li>
+</ul>
+</body>
+]]></description>
+            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.8.1.dmg" length="3097359" type="application/octet-stream" sparkle:edSignature="2SlKeyWFdzleKGkwFENx4NpmzvX+9FbugzDr/KCNDxK64Ub6uhoDYut3Lx9Dm0RGPoqGNGhvFLfCZR6wo8fODA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl17-16.delta" sparkle:deltaFrom="16" length="323262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="06w6lxsliUNiJ6AJxpqXgnchEqG38MOfep4jwpKx8i11hrhTr7vz9pLjkWQCkMwXdQyWWK1ktR8xLIEesFI2BA=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl17-15.delta" sparkle:deltaFrom="15" length="452790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="leufy0N7MwIgueXJss1przmxB57YK4l2y2RNCCP2WzAwP+yWVqVX6RuQjMktraRz8uoZSSAR8gWwbANgiIGjDA=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl17-13.delta" sparkle:deltaFrom="13" length="635786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yR7HZ5D5mvQwkycgWQGCfCkXVKsvr5C8HrlmoUD0oLFOi2OjLxVcbAIfVO/AbKqaY7rgyGk1ilrdsSg2MZmWCQ=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl17-12.delta" sparkle:deltaFrom="12" length="706346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="djR5yL+jkv9EwldB6oUpPUinCfX8cELY7hLxywv2i1tFezPGOTOC/8/xkRQ2SnenlJaWLP5L58A6GYC77vcEAg=="/>
+                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl17-11.delta" sparkle:deltaFrom="11" length="723946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qgnqgauln1JXgV/0+DPlkusF2AUamFu9Yk9bcThn9kcwOW/xUTWvx/Q5ALNP9ZtPT9tE43/1r9W1JPhmY3WUCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Sun, 06 Dec 2026 16:32:23 -0600</pubDate>
             <link>https://4realia.github.io/MacControl-releases/</link>
@@ -55,32 +80,6 @@
                 <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl15-13.delta" sparkle:deltaFrom="13" length="410802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZL23VRHuT47LicNaJxnI20oUupyXdPPU8b9JamU8oD6/N3NdcHm9arXqPat5wwH4bCSE4a/iecPCVfi8TuEbCg=="/>
                 <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl15-12.delta" sparkle:deltaFrom="12" length="486490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PKZDrt1WKA+1kVJSBOpkTZlsFG6hISpCk+Ebgc8dDKr3mcyi5pJSr1+FocAM9YjRxTgX+xJnn9WKcdcR/9mWDA=="/>
                 <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl15-11.delta" sparkle:deltaFrom="11" length="512438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OuZfppcaVcKo4bojxaPwkNKqjkn+Ztwv6SyzySG20wgcVMJ6Z9faipAzjbDvBppePcW5I0BKB3CA6ntO/VOLCg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.6.2</title>
-            <pubDate>Sun, 29 Nov 2026 19:03:57 -0700</pubDate>
-            <link>https://4realia.github.io/MacControl-releases/</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><body style="font: 13px -apple-system, sans-serif">
-<p>Safety fixes from an independent code review.</p>
-<ul>
-<li><strong>Uninstaller:</strong> if the admin step fails partway, the items that were already moved are now recorded in the Change Log, so they can be undone instead of being purged later. Items that are already gone are skipped. Items you own go to the Trash even in /Library, so the holding folder only holds system-owned items.</li>
-<li><strong>Uninstaller undo:</strong> only system-owned items that match their Change Log entry are moved back. Items that are missing, whose original spot is taken, or whose folder isn't a plain system folder are skipped and listed, not moved inside something else. MacControl checks what was actually restored; if anything wasn't, you can undo again to restore the rest.</li>
-<li><strong>Display Reset:</strong> the system display file is now backed up with admin rights into a folder only root can change, and restored only from there. Undo checks every backup exists before touching your current files. Full resets made by older versions can't restore the system file automatically; the Change Log says where its backup is.</li>
-<li><strong>Startup Items:</strong> undoing a change to a system service only acts on a job whose startup file is in /Library/LaunchDaemons with the same label. Admin commands for <code>launchctl</code> and <code>sfltool</code> are limited to their exact expected forms.</li>
-<li><strong>Uninstaller matching:</strong> apps with a too-general bundle ID (like <code>com</code>) match no files; files under Apple's <code>com.apple.*</code> names are never pre-ticked unless the app is verified as Apple's own (checked against Apple's root certificate, not the certificate name); files that also belong to another installed app are shown unticked.</li>
-<li><strong>Cleanup:</strong> "MacControl backups" no longer includes the Dock backups folder, which Dock undo needs.</li>
-<li>Release script: checks that the app's update key matches the signing key in your Keychain.</li>
-</ul>
-</body>
-]]></description>
-            <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl-0.6.2.dmg" length="2626935" type="application/octet-stream" sparkle:edSignature="5gm78uK/jks1x7r2bfNRh2vvwcL2AvRIN1xzb4E+ubrqnTAhk40CFAI17aE/xiCwhGy5uonhEq3Z1uqZezeBDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl13-12.delta" sparkle:deltaFrom="12" length="264042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Xg0g3uLpzMi/KcdJQgeD9RXTuLcwMBt4yW/1d7flsFz2vE9coMRGGxaItfajXACSrVgpuKJHvsL2ozOd/x5RAg=="/>
-                <enclosure url="https://4realia.github.io/MacControl-releases/downloads/MacControl13-11.delta" sparkle:deltaFrom="11" length="306346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="idDs32I1uTKRuegj9gMwqtpCvtlqfaUCzOG20SaT0Tyu3X1qA6Q4GGZ5fr8AOehZAMZpAXfCFM7fJw7wDN68BQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
